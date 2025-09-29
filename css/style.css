@@ -1,0 +1,110 @@
+body{
+    background: #2b397e url("Pokebola.png") space;
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 20px;
+    padding: 0;
+}
+
+h1{
+    color: #ffec14;
+    text-align: center;
+  
+}
+#titulo {
+    background-color: #2b397e;
+    border-radius: 20px;
+}
+a {
+    text-decoration: none;
+    color: #ffec14;
+    background-color: #2b397e;
+  
+}
+h2 {
+    color: #ffec14;
+    text-align: center;
+}
+#pokemon-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px
+}
+
+.pokemon-card {
+    background-color: #ffec14;
+    border: 2px solid #2b397e;
+    border-radius: 8px;
+    padding: 10px;
+    width: 150px;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.7)
+
+}
+.pokemon-card img{
+    width: 100px;
+    height: 100px;
+    background-color: #ffec14;
+    border-radius: 8px;
+}
+.pokemon-card{
+
+    font-weight: bold;
+    color:#2b397e;
+    margin-top: 10px;
+    text-transform: capitalize;
+    
+}
+
+.inputdex {
+    background-color: #fa0404;
+    padding: 8px;
+    font-size: 16px;
+    border-radius: 20px;
+    color: white;
+}
+
+.buttondex{
+    padding: 8px 15px;
+    font-size: 16px;
+    margin: 10px;
+    background-color: #2b397e;
+    color: white;
+    cursor: pointer;
+    border-radius: 20px;
+    
+}
+
+.buttondex:hover {
+  background-color: #fa0404;
+  color:white;
+  border-radius: 15px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.7)
+  
+}
+img{
+    width: 150px;
+    height: 150px;
+
+
+}
+header{
+    display: flex;
+    justify-content: center;
+    width: 100%;
+
+}
+.cajapoke {
+    width: 250px;
+    height: auto;
+    text-align: center;
+    border-style: solid;
+    border-color: white;
+    border-width: 10px;
+    margin: 125px;
+    padding: 30px;
+    border-radius: 20px;
+    background-color: #ffec14;
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.7)
+    
+}
